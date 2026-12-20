@@ -48,14 +48,13 @@ Key Results
 • Maximum Flow Accumulation: 18,982 contributing cells
 • Maximum Log-Transformed Flow Accumulation: 4.27836 (Log10[FA + 1])
 
-Project Outputs
+## Project Outputs
 
 The project produced the following analytical and cartographic outputs:
 
-• Analytical Maps (PDF)
-• Complete ModelBuilder Workflow (SVG)
-• Exported Python Script (ArcPy)
-
+* [Analytical Maps (PDF)](Uqda_Analytical_Maps.pdf)
+* [Complete ModelBuilder Workflow (SVG)](Uqda_Hydrology_Model.svg)
+* [Exported Python Script (ArcPy)](Uqda_Hydrology_Model.py)
 Software and Tools
 
 • ArcGIS Pro 3.7.1
@@ -78,5 +77,5 @@ Author
 Aryam Alsaidi
 GIS Graduate | Geospatial Analysis
 
-• Email: ariam.gis@outlook.com
-• Portfolio: ariamibra.github.io/Portfolio.io
+* Email: [ariam.gis@outlook.com](mailto:ariam.gis@outlook.com)
+* Portfolio: [GIS Portfolio](https://ariamibra.github.io/Portfolio.io/)
