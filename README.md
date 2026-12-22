@@ -15,7 +15,7 @@ The project applies DEM-based spatial analysis to characterize watershed topogra
 ## Data Sources and Spatial Reference
 
 * Elevation Dataset: Copernicus DEM GLO-30 (DSM)
-* Data Attribution: © ESA / Airbus, derived from TanDEM-X; accessed via OpenTopography.
+* Data Attribution: © ESA / Airbus, produced from TanDEM-X; accessed via OpenTopography.
 * Spatial Resolution: Approximately 30 m
 * Coordinate Reference System: WGS 1984 UTM Zone 37N (EPSG:32637)
 
@@ -53,8 +53,6 @@ Clipping was performed using watershed boundary layers verified as geometrically
 
 ## Project Outputs
 
-The project produced the following analytical and cartographic outputs:
-
 * [Analytical Maps (PDF)](Uqda_Analytical_Maps.pdf)
 * [Complete ModelBuilder Workflow (SVG)](Uqda_Hydrology_Model.svg)
 * [Exported Python Script (ArcPy)](Uqda_Hydrology_Model.py)
@@ -81,7 +79,7 @@ The analysis is based on terrain-derived hydrological modelling and does not con
 * Horton, R. E. (1945). Erosional development of streams and their drainage basins; hydrophysical approach to quantitative morphology. *Geological Society of America Bulletin*, 56(3), 275–370. https://doi.org/10.1130/0016-7606(1945)56[275:EDOSAT]2.0.CO;2
 * Strahler, A. N. (1952). Hypsometric (area-altitude) analysis of erosional topography. *Geological Society of America Bulletin*, 63(11), 1117–1142. https://doi.org/10.1130/0016-7606(1952)63[1117:HAAOET]2.0.CO;2
 * Strahler, A. N. (1957). Quantitative analysis of watershed geomorphology. *Transactions, American Geophysical Union*, 38(6), 913–920. https://doi.org/10.1029/TR038i006p00913
-* Copernicus DEM GLO-30, © ESA / Airbus, derived from TanDEM-X; accessed via OpenTopography.
+* Copernicus DEM GLO-30, © ESA / Airbus, produced from TanDEM-X; accessed via OpenTopography.
 
 ## Author
 
